@@ -3,7 +3,6 @@ import "./globals.css";
 import "./design-refresh.css";
 import CookieBanner from "@/components/cookie-banner";
 import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_URL } from "@/lib/site";
-import { GoogleAnalytics } from '@next/third-parties/google'
 
 const defaultDescription =
   "Smart cleaning management with digital checklists and photo-proof execution.";
@@ -44,7 +43,6 @@ export default function RootLayout({
         {children}
         <CookieBanner />
       </body>
-      <GoogleAnalytics gaId="G-CJXCN6HZTL" />
     </html>
   );
 }
