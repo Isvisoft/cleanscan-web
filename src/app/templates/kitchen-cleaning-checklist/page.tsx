@@ -4,10 +4,10 @@ import SiteHeader from "@/components/site-header";
 
 const canonical = "/templates/kitchen-cleaning-checklist/";
 const description =
-  "Free restaurant kitchen cleaning checklist for shift, daily, and weekly cleaning. Covers prep areas, cooklines, sinks, storage, floors, drains, and equipment.";
+  "Download a free commercial kitchen cleaning checklist PDF for restaurants. Organize daily and weekly cleaning of prep areas, equipment, sinks, floors and storage.";
 
 export const metadata: Metadata = {
-  title: "Restaurant Kitchen Cleaning Checklist | Free Template",
+  title: "Commercial Kitchen Cleaning Checklist (Free PDF)",
   description,
   alternates: { canonical },
 };
@@ -69,7 +69,7 @@ const weeklyTasks = [
 const faqItems = [
   {
     question: "Is this kitchen cleaning checklist free?",
-    answer: "Yes. You can use the checklist on this page for free and download the printable cleaning log without creating an account.",
+    answer: "Yes. You can use the checklist on this page for free and download the printable kitchen checklist PDF without creating an account.",
   },
   {
     question: "What should a commercial kitchen cleaning checklist include?",
@@ -104,7 +104,7 @@ export default function Page() {
       <SiteHeader />
       <article className="article-wrap">
         <p className="article-kicker">Free Kitchen Template</p>
-        <h1>Restaurant Kitchen Cleaning Checklist (Free Template)</h1>
+        <h1>Commercial Kitchen Cleaning Checklist for Restaurants (Free PDF)</h1>
         <p className="article-lead">
           Use this free restaurant kitchen cleaning checklist to organize shift-based, daily, and
           weekly cleaning across prep areas, cooklines, sinks, dish areas, floors, drains, equipment,
@@ -112,7 +112,7 @@ export default function Page() {
         </p>
 
         <div className="hero-actions article-actions">
-          <a className="hero-cta" href="/downloads/cleaning-log.pdf" download>Download Printable Cleaning Log</a>
+          <a className="hero-cta" href="/downloads/commercial-kitchen-cleaning-checklist.pdf" download>Download Free Kitchen Checklist PDF</a>
           <Link className="outline-cta" href="/solutions/restaurant-cleaning-management/">Use It Digitally</Link>
           <a className="outline-cta" href="#commercial-kitchen-cleaning-checklist">View Kitchen Checklist</a>
         </div>
@@ -153,7 +153,7 @@ export default function Page() {
         <section>
           <h2>Printable restaurant kitchen cleaning checklist</h2>
           <p>
-            Use the table above as a printable starting point for your kitchen routine. Keep the
+            Download the dedicated checklist PDF or use the table above as a printable starting point for your kitchen routine. Keep the
             area, task, frequency, responsible role, and verification columns together so staff can
             see exactly what must be done and managers can review completion consistently.
           </p>
@@ -169,6 +169,10 @@ export default function Page() {
           <TaskSection sections={weeklyTasks} />
         </section>
 
+        <section>
+          <h2>Ice machine cleaning records</h2>
+          <p>Use a separate <Link href="/templates/ice-machine-cleaning-log/">ice machine cleaning log</Link> to document scheduled cleaning and sanitizing for each machine, following its manual and applicable requirements.</p>
+        </section>
         <section>
           <h2>Kitchen line checks</h2>
           <p>
