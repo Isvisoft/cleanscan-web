@@ -132,9 +132,10 @@ export default function TemplatesIndexPage() {
           kitchens, restrooms, opening, closing, inspections, and recurring schedules.
         </p>
         <div className="hero-actions">
-          <a className="hero-cta" href="/templates/cleaning-log-template/">
+          <Link className="hero-cta" href="/templates/cleaning-log-template/">
             View Free Cleaning Log PDF
-          </a>
+          </Link>
+          <a className="outline-cta" href="/downloads/workplace-cleaning-log.pdf" download>Download Blank Log</a>
           <Link className="outline-cta" href="/cleaning-management-software/">
             Use Templates Digitally
           </Link>
