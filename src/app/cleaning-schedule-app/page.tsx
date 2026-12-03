@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Cleaning Schedule App for Recurring Cleaning Tasks",
+  title: "Cleaning Schedule App for Businesses & Teams",
   description:
     "Cleaning schedule app for recurring tasks by space, shift, day, week, or month. Assign responsibilities, track completion, and manage overdue cleaning.",
   alternates: { canonical: "/cleaning-schedule-app/" },
@@ -23,7 +23,7 @@ export default function Page() {
       <SiteHeader />
       <article className="article-wrap">
         <p className="article-kicker">Recurring Cleaning Schedules</p>
-        <h1>Cleaning Schedule App for Recurring Cleaning Tasks</h1>
+        <h1>Cleaning Schedule App for Business Cleaning Teams</h1>
         <p className="article-lead">
           Use CleanScan to schedule cleaning by shift, service block, day, week, or month. Assign
           responsibility once, repeat tasks automatically, and give managers visibility into
@@ -60,7 +60,7 @@ export default function Page() {
         </section>
 
         <section>
-          <h2>Restaurant cleaning schedule app</h2>
+          <h2>Cleaning schedule app for restaurants and commercial spaces</h2>
           <p>
             Restaurant managers can schedule separate routines for opening, service, closing,
             kitchen, dining room, bar, restrooms, and weekly deep cleaning. Each task keeps its own
@@ -110,6 +110,7 @@ export default function Page() {
         <section>
           <h2>Related cleaning tools</h2>
           <ul>
+            <li><Link href="/templates/ice-machine-cleaning-log/">Free ice machine cleaning log</Link></li>
             <li><Link href="/cleaning-management-software/">Cleaning management software</Link></li>
             <li><Link href="/cleaning-checklist-app/">Cleaning checklist app</Link></li>
             <li><Link href="/templates/restaurant-cleaning-schedule-template/">Restaurant cleaning schedule template</Link></li>

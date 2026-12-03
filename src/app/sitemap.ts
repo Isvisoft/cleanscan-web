@@ -16,6 +16,8 @@ const routes = [
   "/solutions/restroom-quality-control/",
   "/solutions/health-inspection-readiness/",
   "/templates/",
+  "/templates/cleaning-log-template/",
+  "/templates/ice-machine-cleaning-log/",
   "/templates/commercial-cleaning-checklist/",
   "/templates/bathroom-cleaning-checklist/",
   "/templates/bathroom-cleaning-schedule/",

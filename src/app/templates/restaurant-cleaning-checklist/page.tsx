@@ -58,6 +58,8 @@ const monthlyTasks = [
 const relatedTemplates = [
   { title: "Restaurant Cleaning Schedule Template", href: "/templates/restaurant-cleaning-schedule-template/" },
   { title: "Restroom Cleaning Log Template", href: "/templates/restroom-cleaning-log/" },
+  { title: "Ice Machine Cleaning Log", href: "/templates/ice-machine-cleaning-log/" },
+  { title: "Cleaning Log Template", href: "/templates/cleaning-log-template/" },
   { title: "Kitchen Cleaning Checklist", href: "/templates/kitchen-cleaning-checklist/" },
   { title: "Bar Cleaning Checklist", href: "/templates/bar-cleaning-checklist/" },
   { title: "Dining Room Cleaning Checklist", href: "/templates/restaurant-dining-room-cleaning-checklist/" },

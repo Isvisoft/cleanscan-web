@@ -3,9 +3,9 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Free Restaurant Cleaning Schedule Template | Daily & Weekly",
+  title: "Restaurant Cleaning Schedule Template (Free PDF)",
   description:
-    "Free restaurant and cafe cleaning schedule template for daily, weekly, opening, and closing tasks. Assign frequency, owner, manager verification, and food-hygiene cleaning routines.",
+    "Download a free printable restaurant cleaning schedule PDF for daily, weekly and monthly cleaning. Organize kitchen, restroom and closing tasks by frequency and owner.",
   alternates: { canonical: "/templates/restaurant-cleaning-schedule-template/" },
 };
 
@@ -37,7 +37,7 @@ const faq = [
   {
     question: "Can I use this as a printable restaurant cleaning schedule?",
     answer:
-      "Yes. Use the schedule below as a printable starting point, then adapt tasks and frequencies to your operation.",
+      "Yes. Download the free restaurant cleaning schedule PDF, then adapt tasks and frequencies to your operation.",
   },
   {
     question: "What is the difference between a cleaning checklist and a cleaning schedule?",
@@ -59,8 +59,8 @@ export default function Page() {
         </p>
 
         <div className="article-actions">
-          <a className="hero-cta" href="/downloads/cleaning-log.pdf" download>
-            Download Printable Cleaning Log
+          <a className="hero-cta" href="/downloads/restaurant-cleaning-schedule.pdf" download>
+            Download Free Restaurant Schedule PDF
           </a>
           <Link className="outline-cta" href="/templates/restaurant-cleaning-checklist/">
             View Master Cleaning Checklist
@@ -169,6 +169,7 @@ export default function Page() {
           <Link className="hero-cta" href="/solutions/restaurant-cleaning-management/">
             See Restaurant Cleaning Management
           </Link>
+          <Link className="outline-cta" href="/contact/">Request a Demo</Link>
         </section>
 
         <section>
