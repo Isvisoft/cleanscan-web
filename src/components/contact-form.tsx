@@ -1,6 +1,7 @@
 "use client";
 
 import { FormEvent, useState } from "react";
+import { sendGAEvent } from "@next/third-parties/google";
 
 type FormStatus = "idle" | "submitting" | "success" | "error";
 
@@ -34,6 +35,12 @@ export default function ContactForm() {
         return;
       }
 
+      if (localStorage.getItem("cleanscan_cookie_consent") === "accepted") {
+        try {
+          sendGAEvent("event", "demo_request_success", { template_path: sessionStorage.getItem("cleanscan_template_source") || "none" });
+          sessionStorage.removeItem("cleanscan_template_source");
+        } catch { /* Analytics must not affect a successful contact request. */ }
+      }
       form.reset();
       setStatus("success");
       setMessage("Thanks. We received your request and will contact you soon.");
