@@ -83,6 +83,8 @@ const templates = [
 ];
 
 const additionalTemplates = [
+  { title: "Cleaning Log Template", href: "/templates/cleaning-log-template/", description: "Blank printable cleaning record and sign-off sheet for any workplace." },
+  { title: "Ice Machine Cleaning Log", href: "/templates/ice-machine-cleaning-log/", description: "Record equipment cleaning, sanitizing, corrective actions, and verification." },
   { title: "Bathroom Cleaning Checklist", href: "/templates/bathroom-cleaning-checklist/", description: "Daily, weekly and employee bathroom cleaning tasks for workplaces and public facilities." },
   { title: "Bathroom Cleaning Schedule", href: "/templates/bathroom-cleaning-schedule/", description: "Time-block, daily and weekly restroom cleaning schedules." },
   { title: "Commercial Cleaning Checklist", href: "/templates/commercial-cleaning-checklist/", description: "Shared facilities, entrances, restrooms and common commercial spaces." },
@@ -130,10 +132,10 @@ export default function TemplatesIndexPage() {
           kitchens, restrooms, opening, closing, inspections, and recurring schedules.
         </p>
         <div className="hero-actions">
-          <a className="hero-cta" href="/downloads/cleaning-log.pdf" download>
-            Download Printable Cleaning Log
+          <a className="hero-cta" href="/templates/cleaning-log-template/">
+            View Free Cleaning Log PDF
           </a>
-          <Link className="outline-cta" href="/solutions/restaurant-cleaning-management/">
+          <Link className="outline-cta" href="/cleaning-management-software/">
             Use Templates Digitally
           </Link>
         </div>
