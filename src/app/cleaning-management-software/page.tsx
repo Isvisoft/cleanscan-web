@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Cleaning Management Software for Teams & Facilities",
+  title: "Cleaning Management Software for Commercial Facilities",
   description:
     "Manage recurring cleaning tasks across restaurants and facilities. Assign work, track missed checks, keep digital records, and review cleaning performance by space.",
   alternates: { canonical: "/cleaning-management-software/" },
@@ -161,6 +161,7 @@ export default function Page() {
         <section>
           <h2>Related cleaning software</h2>
           <ul>
+            <li><Link href="/templates/cleaning-log-template/">Free workplace cleaning log template</Link></li>
             <li><Link href="/cleaning-checklist-app/">Cleaning checklist app</Link></li>
             <li><Link href="/templates/commercial-cleaning-checklist/">Free commercial cleaning checklist PDF</Link></li>
             <li><Link href="/cleaning-schedule-app/">Cleaning schedule app</Link></li>
