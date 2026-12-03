@@ -3,9 +3,9 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Free Printable Restroom Cleaning Log PDF",
+  title: "Restroom & Bathroom Cleaning Log Template (Free PDF)",
   description:
-    "Download a free printable restroom cleaning log PDF for hourly or service-block checks, supplies, issues, corrective actions, signatures, and manager verification.",
+    "Download a free printable restroom or bathroom cleaning log PDF and staff sign-off sheet. Track hourly checks, supplies, issues, initials, and verification.",
   alternates: { canonical: "/templates/restroom-cleaning-log/" },
 };
 
@@ -55,7 +55,7 @@ export default function Page() {
       <SiteHeader />
       <article className="article-wrap">
         <p className="article-kicker">Free Printable Template</p>
-        <h1>Restroom & Washroom Cleaning Log Template</h1>
+        <h1>Restroom & Bathroom Cleaning Log Template</h1>
         <p className="article-lead">
           Use this free restroom cleaning log and checklist to record recurring checks, supplies,
           incidents, corrective actions, signatures, and manager verification. It works for
@@ -64,7 +64,7 @@ export default function Page() {
 
         <div className="hero-actions article-actions">
           <a className="hero-cta" href="/downloads/restroom-cleaning-log.pdf" download>
-            Download Free Restroom Log PDF
+            Download Free Bathroom & Restroom Log PDF
           </a>
           <Link className="outline-cta" href="/solutions/restroom-quality-control/">
             Run Restroom Checks Digitally
@@ -74,7 +74,7 @@ export default function Page() {
         </div>
 
         <section id="restroom-cleaning-log-template">
-          <h2>Free printable restroom cleaning log</h2>
+          <h2>Free printable bathroom cleaning log and sign-off sheet</h2>
           <p>
             Use this structure for hourly, scheduled, or service-block restroom checks. Keep the
             record simple enough for staff to complete during service while still capturing issues
@@ -108,7 +108,7 @@ export default function Page() {
             or customer-facing washrooms. The important part is recording frequency, condition,
             supplies, issues, corrective action, and verification consistently. For the task list,
             use the <Link href="/templates/bathroom-cleaning-checklist/">bathroom cleaning checklist</Link>.
-            For timing and frequency, use the{" "}
+            For a general workplace record, use the <Link href="/templates/cleaning-log-template/">cleaning log template</Link>. For timing and frequency, use the{" "}
             <Link href="/templates/bathroom-cleaning-schedule/">bathroom cleaning schedule</Link>.
           </p>
         </section>
@@ -133,6 +133,7 @@ export default function Page() {
             public QR page showing when the restroom was last cleaned.
           </p>
           <Link className="hero-cta" href="/solutions/restroom-quality-control/">See Digital Restroom Cleaning Logs</Link>
+          <Link className="outline-cta" href="/contact/">Request a Demo</Link>
         </section>
 
         <section>
