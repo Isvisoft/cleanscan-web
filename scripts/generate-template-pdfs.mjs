@@ -431,4 +431,89 @@ buildPdf(...portrait, (p) => {
   p.field(y - 34, "Inspector sign-off", 135);
 }, "hotel-housekeeping-checklist.pdf");
 
-console.log("Generated 5 CleanScan template PDFs in public/downloads");
+
+// Blank, reusable US Letter record forms. Keep example entries on the web page.
+buildPdf(...landscape, (p) => {
+  p.title("Free printable template", "Cleaning Log Template",
+    "Record completed cleaning tasks, staff initials, corrective actions and supervisor verification across a workplace.");
+  p.field(480, "Site / location", 145);
+  p.field(460, "Reporting period", 145);
+  p.field(440, "Supervisor", 145);
+  p.sectionTitle(413, "Cleaning record and sign-off");
+  const y = p.table({
+    y: 397,
+    headers: ["Date / time", "Area", "Task completed", "Staff initials", "Issues / action", "Verified by"],
+    rows: Array.from({ length: 10 }, () => ["", "", "", "", "", ""]),
+    widths: [86, 100, 170, 75, 190, 103],
+    font: 8,
+    rowMin: 25,
+  });
+  p.notes(y - 10, "Additional notes / follow-up", 45);
+}, "workplace-cleaning-log.pdf");
+
+buildPdf(...landscape, (p) => {
+  p.title("Free printable template", "Ice Machine Cleaning Log",
+    "Record completed cleaning and sanitizing per equipment instructions and applicable food safety requirements.");
+  p.field(480, "Site / location", 145);
+  p.field(460, "Equipment / machine ID", 155);
+  p.field(440, "Supervisor", 145);
+  p.sectionTitle(413, "Cleaning and sanitizing record");
+  const y = p.table({
+    y: 397,
+    headers: ["Date / time", "Machine ID", "Work performed", "Staff initials", "Issues / action", "Verified by"],
+    rows: Array.from({ length: 9 }, () => ["", "", "", "", "", ""]),
+    widths: [86, 94, 176, 75, 190, 103],
+    font: 8,
+    rowMin: 25,
+  });
+  p.notes(y - 10, "Follow-up / equipment service required", 50);
+  p.wrappedText(34, 57, "Follow the manufacturer instructions and local requirements. This record does not establish a universal cleaning interval or certify compliance.", 135, 8, "F1", C.muted, 10);
+}, "ice-machine-cleaning-log.pdf");
+
+buildPdf(...landscape, (p) => {
+  p.title("Free printable template", "Restaurant Cleaning Schedule",
+    "Plan opening, service, closing, daily, weekly and monthly cleaning by area, frequency and assigned role.");
+  p.field(480, "Restaurant / location", 145);
+  p.field(460, "Week / period", 145);
+  p.field(440, "Manager", 145);
+  const rows = [
+    ["Opening", "Check guest areas, restrooms and service stations", "Opening shift", "", ""],
+    ["Kitchen", "Clean and sanitize food-contact surfaces per procedure", "Daily / after use", "", ""],
+    ["Restrooms", "Check fixtures, supplies, floors and condition", "Service block", "", ""],
+    ["Dining room", "Clean tables and high-touch surfaces", "Every shift", "", ""],
+    ["Cookline", "Clean equipment and surrounding surfaces", "Closing shift", "", ""],
+    ["Floors / waste", "Clean floors, empty bins and replace liners", "Daily", "", ""],
+    ["Storage", "Clean shelves and inspect spill-prone areas", "Weekly", "", ""],
+    ["Deep cleaning", "Rotate drains, edges and hard-to-reach areas", "Weekly", "", ""],
+    ["Manager review", "Review issues and missed tasks", "Weekly", "", ""],
+    ["Schedule review", "Update tasks, frequency and ownership", "Monthly", "", ""],
+  ];
+  const y = p.table({ y: 414, headers: ["Area / moment", "Cleaning task", "Frequency", "Assigned role", "Done / initials"], rows,
+    widths: [110, 280, 116, 115, 103], font: 8, rowMin: 25 });
+  p.notes(y - 10, "Notes / schedule adjustments", 45);
+}, "restaurant-cleaning-schedule.pdf");
+
+buildPdf(...landscape, (p) => {
+  p.title("Free printable template", "Commercial Kitchen Cleaning Checklist",
+    "Adapt this shift, daily and weekly checklist to your kitchen layout, equipment instructions and cleaning procedures.");
+  p.field(480, "Kitchen / location", 145);
+  p.field(460, "Date / shift", 145);
+  p.field(440, "Supervisor", 145);
+  const rows = [
+    ["Prep area", "Clean and sanitize food-contact surfaces per procedure", "Before / after use", "", ""],
+    ["Cookline", "Clean handles, controls and approved equipment surfaces", "Every shift", "", ""],
+    ["Dish area", "Clean sinks, drainboards and splash areas", "Daily", "", ""],
+    ["Floors", "Remove debris and clean floors and mats", "Every shift", "", ""],
+    ["Waste", "Empty bins and clean surrounding surfaces", "Daily / as needed", "", ""],
+    ["Storage", "Clean shelves and check spills", "Weekly", "", ""],
+    ["Equipment", "Detail equipment exteriors and hard-to-reach zones", "Weekly", "", ""],
+    ["Ice machine", "Review cleaning due dates and record completed service separately", "Per instructions", "", ""],
+    ["Manager", "Review missed tasks and corrective actions", "Every shift", "", ""],
+  ];
+  const y = p.table({ y: 414, headers: ["Area", "Cleaning task", "Frequency", "Assigned role", "Done / initials"], rows,
+    widths: [100, 290, 116, 115, 103], font: 8, rowMin: 26 });
+  p.notes(y - 10, "Issues / corrective action / verification", 50);
+}, "commercial-kitchen-cleaning-checklist.pdf");
+
+console.log("Generated 9 CleanScan template PDFs in public/downloads");
+
