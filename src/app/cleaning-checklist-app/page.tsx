@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Cleaning Checklist App for Restaurants & Teams | CleanScan",
+  title: "Cleaning Checklist App for Restaurants & Businesses",
   description:
     "Replace paper restaurant cleaning checklists with an app for kitchen, restroom, opening and closing tasks. Assign work, track completion, and show QR cleaning status.",
   alternates: { canonical: "/cleaning-checklist-app/" },
@@ -25,7 +25,7 @@ export default function Page() {
       <SiteHeader />
       <article className="article-wrap">
         <p className="article-kicker">Digital Cleaning Checklists</p>
-        <h1>Cleaning Checklist App for Restaurants & Teams</h1>
+        <h1>Cleaning Checklist App for Restaurants & Business Teams</h1>
         <p className="article-lead">
           Stop checking paper sheets to find out whether cleaning happened. CleanScan turns
           restaurant and facility checklists into assigned digital tasks, so staff know what to do
@@ -118,6 +118,7 @@ export default function Page() {
         <section>
           <h2>Related cleaning software</h2>
           <ul>
+            <li><Link href="/templates/cleaning-log-template/">Free printable cleaning log template</Link></li>
             <li><Link href="/cleaning-management-software/">Cleaning management software</Link></li>
             <li><Link href="/cleaning-schedule-app/">Cleaning schedule app</Link></li>
             <li><Link href="/blog/restaurant-cleaning-checklist-app/">Restaurant cleaning checklist app guide</Link></li>
