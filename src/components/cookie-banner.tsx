@@ -33,7 +33,7 @@ export default function CookieBanner() {
       const path = destination.pathname;
       if (path.startsWith("/downloads/") && path.endsWith(".pdf")) {
         sendGAEvent("event", "template_download_click", { template_path: source, file_path: path });
-      } else if (path.startsWith("/solutions/") || /^\\/cleaning-(management-software|checklist-app|schedule-app)\\/?$/.test(path) || path === "/contact/" || path === "/pricing/") {
+      } else if (path.startsWith("/solutions/") || ["/cleaning-management-software/", "/cleaning-checklist-app/", "/cleaning-schedule-app/", "/contact/", "/pricing/"].includes(path)) {
         sessionStorage.setItem("cleanscan_template_source", source);
         sendGAEvent("event", "template_product_click", { template_path: source, destination_path: path });
       }
