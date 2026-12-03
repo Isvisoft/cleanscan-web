@@ -3,7 +3,7 @@ import Link from "next/link";
 import SiteHeader from "@/components/site-header";
 
 export const metadata: Metadata = {
-  title: "Digital Restroom Cleaning Log & QR Status | CleanScan",
+  title: "Digital Restroom & Bathroom Cleaning Log with QR Status",
   description:
     "Replace paper restroom logs with scheduled digital checks, completion history, issue tracking, and a public QR page showing the last cleaning time.",
   alternates: { canonical: "/solutions/restroom-quality-control/" },
