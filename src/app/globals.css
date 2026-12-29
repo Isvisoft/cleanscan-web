@@ -1291,3 +1291,54 @@ a { text-decoration: none; color: inherit; }
   }
   .seo-template-page .template-table tr { break-inside: avoid; }
 }
+
+
+/* Site-wide resource navigation: compact, visible and accessible. */
+.resource-footer {
+  border-top: 1px solid #dce5eb;
+  background: #f7fafc;
+  color: #34506a;
+  padding: 24px 20px;
+}
+.resource-footer-grid {
+  max-width: 1120px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px 36px;
+}
+.resource-footer-heading {
+  margin: 0 0 8px;
+  font-size: .9rem;
+  font-weight: 650;
+}
+.resource-footer-group ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.resource-footer-group li {
+  margin: 0 0 5px;
+  line-height: 1.5;
+}
+.resource-footer-group a {
+  font-size: .875rem;
+  color: #34506a;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.resource-footer-group a:hover,
+.resource-footer-group a:focus-visible {
+  color: #18374e;
+}
+@media (max-width: 700px) {
+  .resource-footer-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px 20px;
+  }
+}
+@media (max-width: 420px) {
+  .resource-footer-grid {
+    grid-template-columns: 1fr;
+  }
+}
