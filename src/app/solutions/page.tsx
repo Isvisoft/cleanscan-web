@@ -10,6 +10,9 @@ export const metadata: Metadata = {
 };
 
 const solutions = [
+  {"title":"Cleaning Inspection Software","href":"/cleaning-inspection-software/","description":"Schedule recurring quality checks and review cleaning completion, issues and records by space.","cta":"View Cleaning Inspection Software"},
+  {"title":"Hotel Housekeeping Software","href":"/hotel-housekeeping-software/","description":"Organize housekeeping cleaning routines for rooms and shared areas, without replacing your hotel PMS.","cta":"View Hotel Housekeeping Software"},
+  {"title":"Cleaning Tracking App","href":"/cleaning-tracking-app/","description":"Track completed, pending and overdue cleaning work by space.","cta":"View Cleaning Tracking App"},
   {
     title: "Cleaning Management Software",
     href: "/cleaning-management-software/",

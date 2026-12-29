@@ -10,6 +10,9 @@ const routes = [
   "/cleaning-management-software/",
   "/cleaning-checklist-app/",
   "/cleaning-schedule-app/",
+  "/cleaning-inspection-software/",
+  "/hotel-housekeeping-software/",
+  "/cleaning-tracking-app/",
   "/solutions/",
   "/solutions/restaurant-cleaning-management/",
   "/solutions/food-and-beverage-cleaning-dashboard/",
@@ -69,7 +72,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
             route === "/pricing/" ||
             route === "/cleaning-management-software/" ||
             route === "/cleaning-checklist-app/" ||
-            route === "/cleaning-schedule-app/"
+            route === "/cleaning-schedule-app/" ||
+            route === "/cleaning-inspection-software/" ||
+            route === "/hotel-housekeeping-software/" ||
+            route === "/cleaning-tracking-app/"
           ? 0.9
           : 0.7,
   }));

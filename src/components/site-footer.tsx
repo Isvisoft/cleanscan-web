@@ -24,6 +24,9 @@ const groups = [
       ["Restaurant cleaning schedule", "/templates/restaurant-cleaning-schedule-template/"],
       ["All cleaning templates", "/templates/"],
       ["Cleaning management software", "/cleaning-management-software/"],
+      ["Cleaning Inspection Software", "/cleaning-inspection-software/"],
+      ["Hotel Housekeeping Software", "/hotel-housekeeping-software/"],
+      ["Cleaning Tracking App", "/cleaning-tracking-app/"],
     ],
   },
 ];
