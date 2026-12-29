@@ -108,6 +108,7 @@ export default function Page() {
             {faqs.map(([q,a]) => <details key={q}><summary>{q}</summary><p>{a}</p></details>)}
           </div>
         </section>
+      <section><h2>Manage recurring hotel cleaning digitally</h2><p>Explore <Link href="/hotel-housekeeping-software/">hotel housekeeping software for cleaning tasks</Link> when your team needs assignments, schedules and completion records by space.</p></section>
       </article>
     </main>
   );

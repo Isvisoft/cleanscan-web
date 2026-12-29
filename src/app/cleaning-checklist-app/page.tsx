@@ -118,6 +118,8 @@ export default function Page() {
         <section>
           <h2>Related cleaning software</h2>
           <ul>
+            <li><Link href="/cleaning-tracking-app/">Cleaning tracking app</Link></li>
+            <li><Link href="/cleaning-inspection-software/">Cleaning inspection software</Link></li>
             <li><Link href="/templates/cleaning-log-template/">Free printable cleaning log template</Link></li>
             <li><Link href="/cleaning-management-software/">Cleaning management software</Link></li>
             <li><Link href="/cleaning-schedule-app/">Cleaning schedule app</Link></li>

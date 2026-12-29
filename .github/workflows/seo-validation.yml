@@ -52,3 +52,10 @@ jobs:
               parser.feed(Path(path).read_text())
               assert required <= parser.links, (path, required - parser.links)
           PY
+      - name: Check commercial landing pages
+        run: |
+          for slug in cleaning-inspection-software hotel-housekeeping-software cleaning-tracking-app; do
+            test -s "out/$slug/index.html"
+            grep -q "/$slug/" out/sitemap.xml
+            grep -q "href=\"/$slug/\"" out/index.html
+          done
