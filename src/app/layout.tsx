@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import "./globals.css";
 import "./design-refresh.css";
+import SiteFooter from "@/components/site-footer";
 import CookieBanner from "@/components/cookie-banner";
 import { DEFAULT_OG_IMAGE, DEFAULT_OG_IMAGE_ALT, SITE_URL } from "@/lib/site";
 
@@ -41,6 +42,7 @@ export default function RootLayout({
     <html lang="en">
       <body>
         {children}
+        <SiteFooter />
         <CookieBanner />
       </body>
     </html>

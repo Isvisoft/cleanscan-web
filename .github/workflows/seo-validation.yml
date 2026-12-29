@@ -27,3 +27,28 @@ jobs:
           done
           grep -q '/templates/cleaning-log-template/' out/sitemap.xml
           grep -q '/templates/ice-machine-cleaning-log/' out/sitemap.xml
+      - name: Check crawlable footer links
+        run: |
+          python3 - <<'PY'
+          from html.parser import HTMLParser
+          from pathlib import Path
+          class FooterLinks(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.active = False
+                  self.links = set()
+              def handle_starttag(self, tag, attrs):
+                  attrs = dict(attrs)
+                  if tag == "footer" and "resource-footer" in attrs.get("class", "").split():
+                      self.active = True
+                  if self.active and tag == "a":
+                      self.links.add(attrs.get("href"))
+              def handle_endtag(self, tag):
+                  if tag == "footer":
+                      self.active = False
+          required = {"/templates/cleaning-log-template/", "/templates/ice-machine-cleaning-log/", "/templates/restroom-cleaning-log/"}
+          for path in ["out/index.html", "out/templates/index.html", "out/templates/restaurant-cleaning-checklist/index.html"]:
+              parser = FooterLinks()
+              parser.feed(Path(path).read_text())
+              assert required <= parser.links, (path, required - parser.links)
+          PY
